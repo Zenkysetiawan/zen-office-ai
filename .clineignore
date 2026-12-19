@@ -1,0 +1,20 @@
+# Dependensi dan hasil build (besar, tidak perlu dibaca)
+node_modules/
+dist/
+build/
+.vite/
+
+# Lockfile sengaja diabaikan agar hemat token (ukurannya besar).
+# Untuk diagnosa versi pakai perintah: npm ls, npm view <paket> peerDependencies
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Log, git, cache
+*.log
+.git/
+.cache/
+
+# Rahasia
+.env
+.env.*
