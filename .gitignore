@@ -1,6 +1,23 @@
+# Existing entries
 node_modules/
-   dist/
-   .vite/
-   *.log
-   .env
-   .env.*
+dist/
+.vite/
+*.log
+.env
+.env.*
+
+# Added from Vite template
+logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+dist-ssr
+*.local
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
