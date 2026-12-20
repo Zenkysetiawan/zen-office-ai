@@ -1,0 +1,44 @@
+{
+  "agents": {
+    "sekretaris": {
+      "name": "Sekretaris Pribadi",
+      "role": "Morning briefing, jadwal, todo, prioritas harian",
+      "status": "idle",
+      "current_task": "",
+      "last_output": "D:\\hermes-agent\\office-workspace\\laporan\\briefing_2026-12-19.md",
+      "updated_at": "2026-12-19T13:40:31+07:00"
+    },
+    "riset": {
+      "name": "Asisten Riset",
+      "role": "Riset topik/tren, catatan ke riset/",
+      "status": "idle",
+      "current_task": "",
+      "last_output": "",
+      "updated_at": ""
+    },
+    "skrip": {
+      "name": "Kreator Skrip & Brief",
+      "role": "Brief & skrip konten di konten/, menunggu ACC",
+      "status": "idle",
+      "current_task": "",
+      "last_output": "",
+      "updated_at": ""
+    },
+    "produksi": {
+      "name": "Tim Produksi",
+      "role": "Eksekusi produksi setelah ACC eksplisit",
+      "status": "idle",
+      "current_task": "",
+      "last_output": "",
+      "updated_at": ""
+    },
+    "arsip": {
+      "name": "Admin Arsip D",
+      "role": "Merapikan file Drive D aman + log pemindahan",
+      "status": "idle",
+      "current_task": "",
+      "last_output": "",
+      "updated_at": ""
+    }
+  }
+}
